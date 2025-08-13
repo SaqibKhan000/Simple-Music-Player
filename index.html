@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player By M Saqib Khan</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body> 
+    <div class="container">
+      <img src="./singer.png" alt="" />
+      <h2>Despacito</h2>
+      <p>Background Calm Music</p>
+
+      <audio src="./future-design-344320.mp3" id="song" controls style="display: none;"></audio>
+     <div>
+         <input type="range" value="0" id="progress" />
+     </div>
+      <div class="control-icons">
+        <i class="fa-solid fa-backward"></i>
+        <i class="fa-solid fa-play" id="play-pause" onclick="playPause();"></i>
+        <i class="fa-solid fa-forward"></i>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
